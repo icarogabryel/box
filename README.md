@@ -10,3 +10,5 @@ for the register file.
 
 This work is licensed under a
 [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
+
+Created by [Ícaro Gabryel](https://github.com/icarogabryel)
