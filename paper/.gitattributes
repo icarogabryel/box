@@ -1,7 +1,0 @@
-* text=auto
-*.tex diff=tex
-*.bib diff=bibtex
-
-*.jpg binary
-*.png binary
-*.pdf binary
